@@ -1,4 +1,6 @@
 ## Assignment
+[FDND your-tribe-profile-card](https://github.com/fdnd-task/your-tribe-profile-card)
+
 
 The assignment is to create a profile card using HTML, CSS and JavaScript. 
 We have to show our progress from the start to the end and capture this progress on our Wiki in Github. Starting with the first fase, analysing,the following fases will be designing, building, integrating and ending this process with the test fase.
