@@ -6,7 +6,7 @@ What is a dev-Cycle?:
 * Analysis:
 * Design:
 * Building:
-* Integrate
-* Test
+* Integrate:
+* Test:
 
 
