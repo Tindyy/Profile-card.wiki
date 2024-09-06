@@ -12,8 +12,10 @@ https://github.com/Tindyy/Profile-card/issues/4
 In issues 1 and 4 I was informed of the error of multiple of the same id's for different elements.
 I have read these issues and modified my html. I changes the id's to a class.
 before: 
+
 ![image](https://github.com/user-attachments/assets/302a91a0-52ef-4746-a597-7a2b0722b10b)
 after:
+
 ![image](https://github.com/user-attachments/assets/f64d6371-f1b7-475d-8cae-8240a37621cc)
 
 
