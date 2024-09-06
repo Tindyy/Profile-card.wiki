@@ -10,7 +10,8 @@ https://github.com/Tindyy/Profile-card/issues/4
 ## issues fixed
 
 In issues 1 and 4 I was informed of the error of multiple of the same id's for different elements.
-I have read these issues and modified my html. I changes the id's to a class.
+I have read these issues and modified my html. I changes the id's to a class. This also fixed the issue mentioned in issue 2 about the logo. which is now on the bottom of the card instead of in the middle behind the .socials.
+
 before: 
 
 ![image](https://github.com/user-attachments/assets/302a91a0-52ef-4746-a597-7a2b0722b10b)
