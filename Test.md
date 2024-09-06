@@ -1,4 +1,5 @@
 ## Issues received
+https://github.com/Tindyy/Profile-card/issues/1
 
 
 ## reviewing others
