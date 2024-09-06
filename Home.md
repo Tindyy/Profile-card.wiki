@@ -10,3 +10,5 @@ What is a dev-Cycle?:
 * Test:
 
 
+The client:
+School
